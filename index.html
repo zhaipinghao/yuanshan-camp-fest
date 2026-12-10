@@ -6,14 +6,21 @@
   <title>圓山露營音樂節 2027 × 94MONSTER｜提案草案</title>
   <meta name="description" content="2027/10/9–10/11 國慶連假，臺北花博圓山入口・環形・花海三廣場。捷運圓山站一出站，白天逛野營市集、傍晚聽歌、晚上逛露營夜市。聲音由 94MONSTER 科技露營提供。（提案草案）">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#13241a">
+  <meta name="theme-color" content="#172527">
   <meta property="og:title" content="圓山露營音樂節 2027 × 94MONSTER（提案草案）">
   <meta property="og:description" content="國慶連假，捷運圓山站一出站：白天逛野營市集、傍晚聽歌、晚上逛露營夜市。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zhaipinghao.github.io/yuanshan-camp-fest/">
-  <meta property="og:image" content="https://zhaipinghao.github.io/yuanshan-camp-fest/assets/x23-night-1600.jpg">
+  <meta property="og:image" content="https://zhaipinghao.github.io/yuanshan-camp-fest/assets/ai-hero-poster-1920.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2314121b%27/%3E%3Ccircle cx=%2744%27 cy=%2722%27 r=%279%27 fill=%27%23e2a62c%27/%3E%3Cpath d=%27M10 52 L30 20 L50 52Z%27 fill=%27%23f4ecdd%27/%3E%3Cpath d=%27M26 52 L30 44 L34 52Z%27 fill=%27%2314121b%27/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23172527%27/%3E%3Ccircle cx=%2744%27 cy=%2720%27 r=%278%27 fill=%27%23e8892c%27/%3E%3Cpath d=%27M8 52 L30 18 L52 52Z%27 fill=%27%23f3ecda%27 stroke=%27%231c2a1f%27 stroke-width=%273%27/%3E%3Cpath d=%27M25 52 L30 42 L35 52Z%27 fill=%27%231c2a1f%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- 字型不擋畫面：先用系統字顯示，Google 字型下載好再換（網路慢時不會整頁空白） -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&amp;display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;500;700;900&amp;display=swap"></noscript>
+  <link rel="preload" as="image" href="assets/ai-hero-poster-m.jpg" media="(max-width: 700px)">
+  <link rel="preload" as="image" href="assets/ai-hero-poster-1920.jpg" media="(min-width: 701px)">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -41,35 +48,40 @@
   </header>
 
   <main>
-    <!-- 開場：午後到黃昏 -->
+    <!-- 開場：天空跟著動畫從白天變成夜晚，標題顏色也跟著換 -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero__bg" aria-hidden="true">
-        <img src="assets/ai-hero-1400.jpg" srcset="assets/ai-hero-800.jpg 800w, assets/ai-hero-1400.jpg 1400w, assets/ai-hero-2400.jpg 2400w" sizes="100vw" alt="" width="2400" height="1350" fetchpriority="high">
-      </div>
-      <p class="ai-note ai-note--hero">AI 示意圖（Google Gemini 生成），非實景</p>
-      <div class="wrap hero__in">
-        <p class="eyebrow">2027 國慶連假｜臺北花博圓山</p>
-        <h1 class="hero__title" id="hero-title">圓山<br class="br-sm">露營音樂節</h1>
-        <p class="hero__en">YUANSHAN CAMP MUSIC FEST 2027</p>
-        <p class="hero__lead">不用開車、不用搭帳。捷運圓山站一出站，白天逛野營市集、傍晚躺著聽歌、晚上逛露營夜市。</p>
-        <ul class="hero__facts">
-          <li><b>2027/10/9（六）– 10/11（一）</b></li>
-          <li>入口・環形・花海三廣場</li>
-          <li>免費入場</li>
-        </ul>
+      <div class="wrap hero__sky">
+        <h1 class="hero__title" id="hero-title"><span>圓山</span><span>露營音樂節</span></h1>
+        <p class="hero__date">
+          <span class="hero__days"><time datetime="2027-10-09">10.09</time><span class="hero__dash" aria-hidden="true"></span><span class="sr">到</span><time datetime="2027-10-11">10.11</time></span>
+          <span class="hero__when"><span class="nb">2027 國慶連假</span><br><span class="nb">臺北花博圓山</span></span>
+        </p>
+        <p class="hero__lead">捷運圓山站一出站，白天逛野營市集、傍晚躺著聽歌、晚上逛露營夜市。免費入場，不用開車、不用搭帳。</p>
         <div class="hero__cta">
-          <a class="btn btn--dark" href="https://zhaipinghao.github.io/yuanshan-camp-map/" target="_blank" rel="noopener">走進 3D 場地地圖 <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--main" href="https://zhaipinghao.github.io/yuanshan-camp-map/" target="_blank" rel="noopener">走進 3D 場地地圖 <span aria-hidden="true">↗</span></a>
           <a class="btn btn--line" href="#partners">一起辦</a>
         </div>
         <p class="hero__sound">聲音由 <b>94MONSTER 科技露營</b> 提供</p>
       </div>
+      <figure class="hero__film">
+        <video class="hero__v hero__v--day" muted playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"
+          poster="assets/ai-hero-poster-1920.jpg" data-src-desk="assets/ai-hero-day2night-1920.mp4" data-src-m="assets/ai-hero-day2night-m.mp4"
+          data-poster-m="assets/ai-hero-poster-m.jpg"></video>
+        <video class="hero__v hero__v--night" muted playsinline loop preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"
+          data-src-desk="assets/ai-night-loop-1920.mp4" data-src-m="assets/ai-night-loop-m.mp4"></video>
+        <figcaption class="hero__note">AI 示意動畫（Gemini 插畫、Google Flow 動態），非實景</figcaption>
+        <button class="hero__toggle" type="button" aria-pressed="false" aria-label="暫停動畫"><span class="hero__icon" aria-hidden="true"></span></button>
+      </figure>
+      <div class="awning" aria-hidden="true"></div>
     </section>
 
-    <!-- 活動概要：白天 -->
+    <!-- 活動概要 -->
     <section class="sec sec--day" id="about" aria-labelledby="about-title">
       <div class="wrap">
-        <p class="kicker">ABOUT</p>
-        <h2 class="h2" id="about-title">三天，把露營搬進城市</h2>
+        <div class="intro">
+          <h2 class="h2" id="about-title"><span class="nb">三天，</span><span class="nb">把露營搬進城市</span></h2>
+          <p class="sec__lead">國慶連假三天，在臺北花博圓山的三座廣場辦一場不用過夜的露營音樂節。逛市集、聽音樂、逛夜市，搭捷運就能來。</p>
+        </div>
         <ul class="stats">
           <li><b>3</b><span>天國慶連假</span></li>
           <li><b>3</b><span>座廣場，各約 1,000㎡</span></li>
@@ -94,19 +106,25 @@
       </div>
     </section>
 
-    <!-- 場地：午後到傍晚 -->
-    <section class="sec sec--afternoon" id="venue" aria-labelledby="venue-title">
+    <!-- 場地：一條動線從白天逛到晚上 -->
+    <section class="sec sec--venue" id="venue" aria-labelledby="venue-title">
       <div class="wrap">
-        <p class="kicker">VENUE</p>
-        <h2 class="h2" id="venue-title">一路從白天逛到晚上</h2>
-        <p class="sec__lead">捷運圓山站 → 入口廣場 → 環形廣場 → 花海廣場，單向一條線逛完。</p>
+        <div class="intro">
+          <h2 class="h2" id="venue-title"><span class="nb">一路從白天</span><span class="nb">逛到晚上</span></h2>
+          <p class="sec__lead">單向一條線逛完三座廣場：白天在入口逛市集，傍晚到環形廣場聽歌，晚上在花海廣場逛夜市。</p>
+        </div>
+        <ol class="route" aria-label="動線">
+          <li class="route__stop route__stop--mrt"><b>捷運圓山站</b><span>1 號出口</span></li>
+          <li class="route__stop"><b>入口廣場</b><span>市集</span></li>
+          <li class="route__stop"><b>環形廣場</b><span>主舞台</span></li>
+          <li class="route__stop"><b>花海廣場</b><span>夜市</span></li>
+        </ol>
         <ol class="plazas">
           <li class="plaza plaza--ent">
-            <figure class="plaza__img"><img src="assets/ai-market-640.jpg" srcset="assets/ai-market-640.jpg 640w, assets/ai-market-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="白天的野營市集示意：白色帆布攤位與木桌，民眾逛攤" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
-            <p class="plaza__no">01・第一站</p>
-            <h3>入口廣場<span>ENTRANCE PLAZA</span></h3>
-            <p class="plaza__size">38 × 26.5 m｜約 1,000㎡</p>
-            <p class="plaza__mood">白天逛市集</p>
+            <figure class="plaza__img"><img src="assets/ai-kv-market-640.jpg" srcset="assets/ai-kv-market-640.jpg 640w, assets/ai-kv-market-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="白天的野營市集插畫：白色帆布攤位、露營車和逛攤的人" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
+            <p class="plaza__no">01</p>
+            <h3>入口廣場</h3>
+            <p class="plaza__meta"><span class="plaza__mood">白天逛市集</span>38 × 26.5 m｜約 1,000㎡</p>
             <ul>
               <li>野營市集：露營小物、戶外服飾、植物文創</li>
               <li>94MONSTER 試聽艙（封閉式，整點 Demo）</li>
@@ -115,11 +133,10 @@
             </ul>
           </li>
           <li class="plaza plaza--ring">
-            <figure class="plaza__img"><img src="assets/ai-sunset-640.jpg" srcset="assets/ai-sunset-640.jpg 640w, assets/ai-sunset-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="傍晚舞台示意：草地上的小舞台，觀眾坐露營椅、躺野餐墊聽歌" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
-            <p class="plaza__no">02・主舞台</p>
-            <h3>環形廣場<span>RING PLAZA</span></h3>
-            <p class="plaza__size">31 × 32.5 m｜約 1,000㎡</p>
-            <p class="plaza__mood">傍晚躺著聽歌</p>
+            <figure class="plaza__img"><img src="assets/ai-kv-stage-640.jpg" srcset="assets/ai-kv-stage-640.jpg 640w, assets/ai-kv-stage-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="草地小舞台插畫：燈串下的樂團，觀眾坐在野餐墊上" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
+            <p class="plaza__no">02</p>
+            <h3>環形廣場</h3>
+            <p class="plaza__meta"><span class="plaza__mood">傍晚躺著聽歌</span>31 × 32.5 m｜約 1,000㎡</p>
             <ul>
               <li>主舞台</li>
               <li>野餐區</li>
@@ -128,11 +145,10 @@
             </ul>
           </li>
           <li class="plaza plaza--flower">
-            <figure class="plaza__img"><img src="assets/ai-night-640.jpg" srcset="assets/ai-night-640.jpg 640w, assets/ai-night-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="夜晚露營夜市示意：燈串下的攤位與餐車" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
-            <p class="plaza__no">03・終點</p>
-            <h3>花海廣場<span>FLOWER PLAZA</span></h3>
-            <p class="plaza__size">63 × 16 m｜約 1,000㎡</p>
-            <p class="plaza__mood">晚上逛夜市</p>
+            <figure class="plaza__img"><img src="assets/ai-kv-nightmarket-640.jpg" srcset="assets/ai-kv-nightmarket-640.jpg 640w, assets/ai-kv-nightmarket-1000.jpg 1000w" sizes="(max-width: 920px) 92vw, 30vw" alt="夜晚露營夜市插畫：燈串亮起的帆布攤位和露營拖車" width="1000" height="750" loading="lazy"><figcaption>AI 示意</figcaption></figure>
+            <p class="plaza__no">03</p>
+            <h3>花海廣場</h3>
+            <p class="plaza__meta"><span class="plaza__mood">晚上逛夜市</span>63 × 16 m｜約 1,000㎡</p>
             <ul>
               <li>露營夜市</li>
               <li>餐車</li>
@@ -147,7 +163,8 @@
             <span class="mapcard__go">走進 3D 地圖 <span aria-hidden="true">↗</span></span>
           </a>
           <figcaption>
-            <b>3D 場地地圖</b>：可以鳥瞰全區，也可以選角色走進去逛、找攤位。手機、iPad、電腦都能開。
+            <b>3D 場地地圖</b>
+            <span>可以鳥瞰全區，也可以選角色走進去逛、找攤位。手機、iPad、電腦都能開。</span>
             <small>提案草案｜廣場尺寸依花博官網，攤位配置為推估。</small>
           </figcaption>
         </figure>
@@ -157,11 +174,13 @@
       </div>
     </section>
 
-    <!-- 節目：夕陽到黃昏 -->
-    <section class="sec sec--sunset" id="program" aria-labelledby="program-title">
+    <!-- 節目：天色從白天走到夜晚 -->
+    <section class="sec sec--program" id="program" aria-labelledby="program-title">
       <div class="wrap">
-        <p class="kicker">PROGRAM</p>
-        <h2 class="h2" id="program-title">三天，三種玩法</h2>
+        <div class="intro">
+          <h2 class="h2" id="program-title"><span class="nb">三天，</span><span class="nb">三種玩法</span></h2>
+          <p class="sec__lead">每天 10:00 開始，主舞台從野營學堂一路排到夜間場。</p>
+        </div>
         <div class="tabs" role="tablist" aria-label="選擇日期">
           <button class="tab" role="tab" id="tab-d1" aria-controls="day-1" aria-selected="true">10/9（六）<span>開幕日</span></button>
           <button class="tab" role="tab" id="tab-d2" aria-controls="day-2" aria-selected="false" tabindex="-1">10/10（日・國慶）<span>國慶野餐日</span></button>
@@ -184,53 +203,59 @@
         </div>
 
         <h3 class="h3">主舞台的一天</h3>
-        <ol class="day">
-          <li style="--c:#f6e7c8"><time>10:00</time><b>野營學堂</b><span>新手露營、無明火野炊、草地瑜珈</span></li>
-          <li style="--c:#f3cf96"><time>13:00</time><b>午後不插電</b><span>民謠、創作歌手</span></li>
-          <li style="--c:#eeb064"><time>15:30</time><b>DJ＋街頭藝人</b><span>低音量 DJ、人氣王 showcase</span></li>
-          <li style="--c:#e8892c"><time>16:30</time><b>夕陽場</b><span>樂團演出</span></li>
-          <li style="--c:#4f6e4a"><time>18:00</time><b>94MONSTER 每日抽獎</b><span>固定時間，大家一起等</span></li>
-          <li style="--c:#2f4f37"><time>18:30</time><b>夜間場</b><span>低音量收尾、營火不插電</span></li>
-          <li style="--c:#1a3022"><time>20:00</time><b>散場</b><span>單向出場</span></li>
-        </ol>
+        <div class="daywrap">
+          <span class="sunmoon" aria-hidden="true"></span>
+          <ol class="day">
+            <li style="--c:#f1ead8"><time>10:00</time><b>野營學堂</b><span>新手露營、無明火野炊、草地瑜珈</span></li>
+            <li style="--c:#efdcb8"><time>13:00</time><b>午後不插電</b><span>民謠、創作歌手</span></li>
+            <li style="--c:#e9bd7c"><time>15:30</time><b>DJ＋街頭藝人</b><span>低音量 DJ、人氣王 showcase</span></li>
+            <li style="--c:#e3a65f"><time>16:30</time><b>夕陽場</b><span>樂團演出</span></li>
+            <li class="is-dark" style="--c:#5d5a44"><time>18:00</time><b>94MONSTER 每日抽獎</b><span>固定時間，大家一起等</span></li>
+            <li class="is-dark" style="--c:#2b3c3b"><time>18:30</time><b>夜間場</b><span>低音量收尾、營火不插電</span></li>
+            <li class="is-dark" style="--c:#1d2d2f"><time>20:00</time><b>散場</b><span>單向出場</span></li>
+          </ol>
+        </div>
 
         <div class="lineup">
-          <h3 class="h3">演出陣容<span class="tag tag--soft">邀請・徵選中</span></h3>
+          <h3 class="h3">演出陣容<span class="tag">邀請・徵選中</span></h3>
           <p>每天 5–6 組，主舞台換場時由 94MONSTER 營地 DJ 區接著放，現場不冷場。名單定案後公布。</p>
-          <ul class="tiers">
-            <li><b>開場</b>公開徵選的青年樂團</li>
-            <li><b>新生代</b>創作型樂團 2 組</li>
-            <li><b>人氣實力</b>1–2 組</li>
-            <li><b>壓軸</b>1 組</li>
-          </ul>
+          <ol class="bill">
+            <li class="bill__top"><b>壓軸</b><span>1 組</span></li>
+            <li><b>人氣實力</b><span>1–2 組</span></li>
+            <li><b>新生代</b><span>創作型樂團 2 組</span></li>
+            <li><b>開場</b><span>公開徵選的青年樂團</span></li>
+          </ol>
         </div>
       </div>
-      <svg class="ridge" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <path d="M0 112 C170 70 320 92 470 62 C640 30 770 94 940 72 C1100 50 1250 84 1440 58 V170 H0Z" fill="#2f4f37"/>
-        <g fill="#1f3a28">
-          <path d="M120 96 l20 -54 l20 54z"/><path d="M162 94 l15 -40 l15 40z"/><path d="M560 70 l22 -60 l22 60z"/><path d="M606 72 l16 -42 l16 42z"/>
-          <path d="M1010 70 l20 -54 l20 54z"/><path d="M1288 74 l22 -58 l22 58z"/>
-          <circle cx="760" cy="74" r="18"/><rect x="757" y="80" width="6" height="16"/><circle cx="1210" cy="70" r="15"/><rect x="1207" y="76" width="6" height="14"/>
-        </g>
-        <path d="M0 140 C230 110 400 132 590 114 C790 96 930 130 1120 112 C1270 99 1360 114 1440 106 V170 H0Z" fill="#13241a"/>
-        <g fill="#13241a"><path d="M300 126 l16 -44 l16 44z"/><path d="M870 122 l18 -48 l18 48z"/><circle cx="1360" cy="104" r="14"/><rect x="1357" y="110" width="6" height="12"/></g>
-        <path d="M470 124 l26 -34 l26 34z" fill="#e8892c"/><path d="M490 124 l6 -10 l6 10z" fill="#13241a"/>
-        <path d="M1150 116 l22 -28 l22 28z" fill="#e8892c"/><path d="M1167 116 l5 -8 l5 8z" fill="#13241a"/>
-      </svg>
+      <figure class="ridge">
+        <img src="assets/ai-kv-ridge-1000.jpg" srcset="assets/ai-kv-ridge-1000.jpg 1000w, assets/ai-kv-ridge-2000.jpg 2000w" sizes="100vw" alt="" width="2000" height="287" loading="lazy">
+        <figcaption>AI 示意</figcaption>
+      </figure>
     </section>
 
-    <!-- 94MONSTER：夜晚 -->
+    <!-- 94MONSTER：夜晚，燈串一顆顆亮起來 -->
     <section class="sec sec--night" id="sound" aria-labelledby="sound-title">
-      <figure class="sound__hero">
-        <picture>
-          <source media="(max-width: 700px)" srcset="assets/x23-night-900.jpg">
-          <img src="assets/x23-night-1600.jpg" alt="94MONSTER X23 奧丁之聲戶外音響，黃昏的營地桌上" width="1600" height="1065" loading="lazy">
-        </picture>
-      </figure>
-      <div class="wrap sound__in">
-        <p class="kicker kicker--glow">SOUND BY 94MONSTER</p>
-        <h2 class="h2" id="sound-title">把音樂帶到戶外</h2>
-        <p class="sec__lead">94MONSTER 是「露營結合科技」的戶外品牌。這三天，全場的聲音都由 94MONSTER 提供，逛到哪裡都聽得到、試得到、買得到。</p>
+      <svg class="lights" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+        <path class="lights__wire" d="M0 8 Q200 64 400 14 Q600 70 800 10 Q1000 60 1200 16" />
+        <g class="lights__bulbs">
+          <g transform="translate(57 22)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(114 31)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(171 37)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(229 37)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(286 34)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(343 26)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g>
+          <g transform="translate(457 28)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(514 37)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(571 41)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(629 40)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(686 35)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(743 25)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g>
+          <g transform="translate(857 22)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(914 31)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(971 36)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(1029 36)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(1086 33)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g><g transform="translate(1143 27)"><path d="M-3 0h6v5h-6z"/><circle cy="12" r="7"/></g>
+        </g>
+      </svg>
+      <div class="wrap sound">
+        <div class="sound__text">
+          <p class="sound__by">SOUND BY 94MONSTER</p>
+          <h2 class="h2" id="sound-title">把音樂帶到戶外</h2>
+          <p class="sec__lead">94MONSTER 是「露營結合科技」的戶外品牌。這三天，全場的聲音都由 94MONSTER 提供，逛到哪裡都聽得到、試得到、買得到。</p>
+        </div>
+        <figure class="sound__photo">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/x23-night-900.jpg">
+            <img src="assets/x23-night-1600.jpg" alt="94MONSTER X23 奧丁之聲戶外音響，黃昏的營地桌上" width="1600" height="1065" loading="lazy">
+          </picture>
+          <figcaption>X23 奧丁之聲｜照片：94MONSTER</figcaption>
+        </figure>
         <ul class="touch">
           <li><b>全場聲音</b><span>主舞台和街頭藝人點位，用 94MONSTER 擴音。</span></li>
           <li><b>入口試聽艙</b><span>封閉式試聽，每整點 10 分鐘 Demo，不吵到市集。</span></li>
@@ -241,18 +266,26 @@
         </ul>
         <div class="products">
           <a class="product" href="https://www.94monster.com/product/detail/1488256/X23?utm_source=yuanshan_fest&amp;utm_medium=fest_site&amp;utm_campaign=fest2027" target="_blank" rel="noopener">
+            <img class="product__img" src="assets/prod-x23-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
             <span class="product__kind">戶外音響</span>
             <b>X23 奧丁之聲</b>
             <span class="product__go">到 94MONSTER 官網看 <span aria-hidden="true">↗</span></span>
           </a>
           <a class="product" href="https://www.94monster.com/product/detail/1947055/X10?utm_source=yuanshan_fest&amp;utm_medium=fest_site&amp;utm_campaign=fest2027" target="_blank" rel="noopener">
+            <img class="product__img" src="assets/prod-x10-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
             <span class="product__kind">便攜藍牙音響</span>
             <b>X10 洛基之聲</b>
             <span class="product__go">到 94MONSTER 官網看 <span aria-hidden="true">↗</span></span>
           </a>
+          <a class="product" href="https://www.94monster.com/product/detail/1650145?utm_source=yuanshan_fest&amp;utm_medium=fest_site&amp;utm_campaign=fest2027" target="_blank" rel="noopener">
+            <img class="product__img" src="assets/prod-imax-480.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            <span class="product__kind">露營投影機</span>
+            <b>IMAX 投影機</b>
+            <span class="product__go">到 94MONSTER 官網看 <span aria-hidden="true">↗</span></span>
+          </a>
           <a class="product product--more" href="https://www.94monster.com/category/117002?utm_source=yuanshan_fest&amp;utm_medium=fest_site&amp;utm_campaign=fest2027" target="_blank" rel="noopener">
-            <span class="product__kind">GO CAMPING</span>
-            <b>科技露營全系列</b>
+            <span class="product__kind">科技露營</span>
+            <b>全系列商品</b>
             <span class="product__go">逛官網 <span aria-hidden="true">↗</span></span>
           </a>
         </div>
@@ -260,13 +293,13 @@
       </div>
     </section>
 
-    <!-- 一起辦：夜空 -->
-    <section class="sec sec--stars" id="partners" aria-labelledby="partners-title">
-      <div class="stars" aria-hidden="true"></div>
+    <!-- 一起辦 -->
+    <section class="sec sec--partners" id="partners" aria-labelledby="partners-title">
       <div class="wrap">
-        <p class="kicker kicker--glow">JOIN US</p>
-        <h2 class="h2" id="partners-title">盡量多跟大家一起辦</h2>
-        <p class="sec__lead">露營社群、戶外品牌、餐車、音樂人，各自負責一塊看得見的內容。</p>
+        <div class="intro">
+          <h2 class="h2" id="partners-title"><span class="nb">盡量多跟</span><span class="nb">大家一起辦</span></h2>
+          <p class="sec__lead">露營社群、戶外品牌、餐車、音樂人，各自負責一塊看得見的內容。</p>
+        </div>
 
         <h3 class="h3">露營社群夥伴<span class="tag tag--lime">邀請中</span></h3>
         <ul class="partners">
@@ -304,11 +337,12 @@
       </div>
     </section>
 
-    <!-- 時程與安全：深夜 -->
-    <section class="sec sec--late" id="plan" aria-labelledby="plan-title">
+    <!-- 時程與安全 -->
+    <section class="sec sec--plan" id="plan" aria-labelledby="plan-title">
       <div class="wrap">
-        <p class="kicker kicker--glow">ROADMAP</p>
-        <h2 class="h2" id="plan-title">從現在到開幕</h2>
+        <div class="intro">
+          <h2 class="h2" id="plan-title">從現在到開幕</h2>
+        </div>
         <ol class="road">
           <li><time>2027／1–2 月</time><span>送花博場地申請；夥伴第一輪洽談</span></li>
           <li><time>2027／3 月</time><span>到露營展拜訪帳篷、露營車與戶外品牌；收齊合作意向</span></li>
@@ -330,6 +364,10 @@
 
     <!-- 聯絡 -->
     <section class="sec sec--end" id="join" aria-labelledby="join-title">
+      <figure class="end__bg">
+        <img src="assets/ai-kv-night-1400.jpg" srcset="assets/ai-kv-night-800.jpg 800w, assets/ai-kv-night-1400.jpg 1400w, assets/ai-kv-night-2400.jpg 2400w" sizes="100vw" alt="" width="2400" height="1350" loading="lazy">
+        <figcaption>AI 示意</figcaption>
+      </figure>
       <div class="wrap join">
         <h2 class="h2" id="join-title">想一起辦？</h2>
         <p>露營社群、戶外品牌、餐車、音樂人都歡迎。先看 3D 地圖找你想要的位置，再跟我們聊。</p>
@@ -343,10 +381,11 @@
   </main>
 
   <footer class="foot">
+    <div class="awning awning--foot" aria-hidden="true"></div>
     <div class="wrap">
       <img src="assets/94monster-logo-white.png" alt="94MONSTER" width="619" height="209" loading="lazy">
-      <p>圓山露營音樂節 2027｜主辦單位：待定</p>
-      <p class="fine">提案草案：所有內容依花博場地核定與合作結果調整。廣場尺寸依花博官網；人次、攤位數為目標值；3D 地圖畫面為示意。標「AI 示意」的照片由 Google Gemini 生成，不是實際活動照片。X23 照片：94MONSTER。</p>
+      <p>圓山露營音樂節 2027｜Yuanshan Camp Music Fest｜主辦單位：待定</p>
+      <p class="fine">提案草案：所有內容依花博場地核定與合作結果調整。廣場尺寸依花博官網；人次、攤位數為目標值；3D 地圖畫面為示意。標「AI 示意」的插畫由 Google Gemini 生成、開場動畫由 Google Flow 生成，不是實際活動畫面。X23 照片：94MONSTER。</p>
     </div>
   </footer>
   <script src="main.js" defer></script>
